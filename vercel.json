@@ -71,6 +71,17 @@
       ],
       "destination": "https://rolador.javaijafoi.dev/$1",
       "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "rolador-nine.vercel.app"
+        }
+      ],
+      "destination": "https://rolador.javaijafoi.dev/$1",
+      "statusCode": 301
     }
   ]
 }
